@@ -1,0 +1,6 @@
+{
+  "name": "Online Examination System",
+  "description": "A comprehensive and secure online testing platform featuring secure multi-role portals (Admin & Student), interactive timed exams, question navigation, tab-blur proctor warnings, instant grading, and automated passing certificate generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
